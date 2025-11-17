@@ -72,7 +72,7 @@ const createLocalStorageMock = () => {
       delete target[prop as string];
       return true;
     },
-    ownKeys() {
+    ownKeys(target) {
       return Object.keys(target);
     },
     has(target, prop) {
